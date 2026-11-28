@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "hexcasting:amethyst_dust",
+    "S": "minecraft:echo_shard"
+  },
+  "pattern": [
+    " D ",
+    "DSD",
+    " D "
+  ],
+  "result": {
+    "id": "oneironaut:pigment_echo"
+  }
+}

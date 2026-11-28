@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "oneironaut:noosphere_basalt",
+    "oneironaut:pseudoamethyst_block",
+    "oneironaut:insubstantial_pseudoamethyst_block",
+    "oneironaut:pseudoamethyst_cluster",
+    "oneironaut:super_budding",
+    "oneironaut:pseudoamethyst_bud_small",
+    "oneironaut:pseudoamethyst_bud_medium",
+    "oneironaut:pseudoamethyst_bud_large",
+    "oneironaut:spacebomb",
+    "oneironaut:hex_resistant_block",
+    "oneironaut:raycast_blocker",
+    "oneironaut:sentinel_sensor",
+    "oneironaut:sentinel_trap",
+    "oneironaut:hover_elevator",
+    "oneironaut:circle"
+  ]
+}

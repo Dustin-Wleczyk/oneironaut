@@ -1,0 +1,39 @@
+{
+  "parent": "oneironaut:enter_noosphere",
+  "criteria": {
+    "tower": {
+      "conditions": {
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "oneironaut:caster_tower"
+            }
+          },
+          "type": "minecraft:entity_properties"
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "oneironaut.advancements.noosphere.find_tower.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "oneironaut:wisp_lantern"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "oneironaut.advancements.noosphere.find_tower"
+    }
+  },
+  "requirements": [
+    [
+      "tower"
+    ]
+  ]
+}

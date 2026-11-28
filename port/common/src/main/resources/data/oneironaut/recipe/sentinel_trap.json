@@ -1,0 +1,17 @@
+{
+  "key": {
+    "B": "hexcasting:slate_block",
+    "C": "hexcasting:impetus/redstone",
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "S": "oneironaut:sentinel_sensor"
+  },
+  "pattern": [
+    " S ",
+    "BPB",
+    "BCB"
+  ],
+  "result": {
+    "id": "oneironaut:sentinel_trap"
+  },
+  "type": "minecraft:crafting_shaped"
+}

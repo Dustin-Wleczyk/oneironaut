@@ -1,0 +1,75 @@
+{
+  "category": "hexcasting:lore",
+  "condition": {
+    "advancement": "oneironaut:lore/treatise3",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "oneironaut:memory_fragment"
+  },
+  "id": "hexcasting:lore/oneironaut_treatise3",
+  "name": "oneironaut.advancements.lore.treatise3",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "oneironaut:lore/treatise3",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.lore.treatise3.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:lore/treatise3",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.oneironaut.lore.treatise3.1.text",
+      "title": "guide.oneironaut.lore.treatise3.1.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:lore/treatise3",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.oneironaut.lore.treatise3.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:lore/treatise3",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.oneironaut.lore.treatise3.3.text",
+      "title": "guide.oneironaut.lore.treatise3.3.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:lore/treatise3",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "text": "guide.oneironaut.lore.treatise3.4.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 8,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

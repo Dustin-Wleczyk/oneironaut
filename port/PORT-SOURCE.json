@@ -1,0 +1,20 @@
+{
+  "upstream": "https://github.com/beholderface/oneironaut.git",
+  "pinned_revision": "4f4e33437bca2a2095d6141bdb16321090a19e06",
+  "original_notice_files": {
+    "LICENSE": "66b8a799f9247042a9adb97d091acfe8f8230e0ee429927552364a631bf0d961",
+    "credits.md": "d4d9454cb9387fa4893ca409337b0c30dea8c00d0dc62025c8a4040607c1ebc5"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "oneironaut-0.5.0+26.3.1.dev.sha256-08d9d51cbfdf.jar",
+  "reference_rc3_sha256": "08d9d51cbfdf0f1fb7b3c2b38c20b390e55e38b30d1900945352b1e35a5012f4",
+  "upstream_author_attribution": "beholderface (2023)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": [
+    "credits.md"
+  ]
+}

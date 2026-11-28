@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    "oneironaut:monkfruit_cooked",
+    "minecraft:sugar",
+    "minecraft:glass_bottle",
+    "hexcasting:amethyst_dust"
+  ],
+  "result": {
+    "id": "oneironaut:hexjam"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

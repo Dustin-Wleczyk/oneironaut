@@ -1,0 +1,104 @@
+{
+  "category": "hexcasting:greatwork",
+  "condition": {
+    "advancement": "oneironaut:enter_noosphere",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "oneironaut:pseudoamethyst_shard"
+  },
+  "id": "hexcasting:greatwork/oneironaut_noosphere_materials",
+  "name": "oneironaut.entry.noosphere_materials",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "item": {
+        "id": "oneironaut:thought_slurry_bucket"
+      },
+      "text": "guide.oneironaut.greatwork.noosphere_materials.0.text",
+      "title": "guide.oneironaut.greatwork.noosphere_materials.0.title",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "item": {
+        "id": "oneironaut:noosphere_basalt"
+      },
+      "text": "guide.oneironaut.greatwork.noosphere_materials.1.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "item": {
+        "id": "oneironaut:pseudoamethyst_block"
+      },
+      "text": "guide.oneironaut.greatwork.noosphere_materials.2.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "item": {
+        "id": "oneironaut:pseudoamethyst_shard"
+      },
+      "text": "guide.oneironaut.greatwork.noosphere_materials.3.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "item": {
+        "id": "oneironaut:media_ice"
+      },
+      "text": "guide.oneironaut.greatwork.noosphere_materials.4.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "item": {
+        "id": "oneironaut:media_gel"
+      },
+      "text": "guide.oneironaut.greatwork.noosphere_materials.5.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,9 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "minecraft:soul_sand"
+  },
+  "resultType": "minecraft:sand",
+  "mediaCost": 50000
+}

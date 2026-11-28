@@ -1,0 +1,32 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:netherite_sword"
+  },
+  "id": "hexcasting:items/oneironaut_mindrender",
+  "name": "oneironaut.entry.mindrender",
+  "pages": [
+    {
+      "id": "page_0",
+      "text": "guide.oneironaut.items.mindrender.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "id": "oneironaut:applymindrender",
+      "input": "guide.oneironaut.items.mindrender.1.input",
+      "op_id": "oneironaut:applymindrender",
+      "output": "",
+      "text": "guide.oneironaut.items.mindrender.1.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 6,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

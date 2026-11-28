@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "M": "oneironaut:concept_modifier_empty",
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "Q": "hexcasting:quenched_allay",
+    "R": "minecraft:red_dye"
+  },
+  "pattern": [
+    "PQP",
+    "RMR",
+    "PQP"
+  ],
+  "result": {
+    "id": "oneironaut:concept_modifier_falsy"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "S": "hexcasting:slate_block",
+    "E": "hexcasting:edified_planks",
+    "D": "minecraft:diamond"
+  },
+  "pattern": [
+    "EEE",
+    "PDP",
+    "SSS"
+  ],
+  "result": {
+    "id": "oneironaut:wisp_capture_device"
+  }
+}

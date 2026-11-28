@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "#oneironaut:conceptdecorators",
+  "result": {
+    "id": "oneironaut:concept_decorator_color/green",
+    "count": 1
+  }
+}

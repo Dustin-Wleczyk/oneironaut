@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "hexcasting:battery",
+    "E": "hexcasting:edified_planks",
+    "A": "oneironaut:pseudoamethyst_block",
+    "W": "#oneironaut:wisp_lanterns"
+  },
+  "pattern": [
+    "AWA",
+    "EPE",
+    "EEE"
+  ],
+  "result": {
+    "id": "oneironaut:decorative_wisp_battery"
+  }
+}

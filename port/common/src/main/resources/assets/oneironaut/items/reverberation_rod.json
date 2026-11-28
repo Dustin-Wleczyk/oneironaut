@@ -1,0 +1,23 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "oneironaut:item/reverberation_rod_casting"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:has_component",
+      "component": "hexcasting:patterns",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "oneironaut:item/reverberation_rod_filled"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "oneironaut:item/reverberation_rod"
+      }
+    }
+  }
+}

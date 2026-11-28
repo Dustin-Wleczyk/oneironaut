@@ -1,0 +1,122 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "oneironaut:enter_noosphere",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "oneironaut:wisp_lantern"
+  },
+  "id": "hexcasting:items/oneironaut_wisp_lantern",
+  "name": "oneironaut.entry.wisp_lanterns",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.items.wisp_lantern.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "oneironaut:wisp_lantern",
+      "recipe_id_2": "oneironaut:wisp_lantern_tinted",
+      "text": "",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.oneironaut.items.wisp_lantern.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe_id_1": "oneironaut:wisp_battery",
+      "text": "guide.oneironaut.items.wisp_lantern.3.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "recipe_id_1": "oneironaut:decorative_wisp_battery",
+      "text": "guide.oneironaut.items.wisp_lantern.4.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "type": "modonomicon:empty"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "text": "guide.oneironaut.items.wisp_lantern.6.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "recipe_id_1": "oneironaut:wisp_capture_device",
+      "text": "guide.oneironaut.items.wisp_lantern.7.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_8",
+      "text": "guide.oneironaut.items.wisp_lantern.8.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

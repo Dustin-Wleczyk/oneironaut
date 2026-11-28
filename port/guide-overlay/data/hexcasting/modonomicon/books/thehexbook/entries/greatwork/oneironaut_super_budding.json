@@ -1,0 +1,141 @@
+{
+  "category": "hexcasting:greatwork",
+  "condition": {
+    "advancement": "oneironaut:enter_noosphere",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "oneironaut:super_budding"
+  },
+  "id": "hexcasting:greatwork/oneironaut_super_budding",
+  "name": "oneironaut.entry.super_budding",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.greatwork.super_budding.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe": "oneironaut:brainsweep/super_budding",
+      "text": "guide.oneironaut.greatwork.super_budding.1.text",
+      "type": "hexcasting:brainsweep"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.oneironaut.greatwork.super_budding.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "item": {
+        "id": "oneironaut:shifting_pseudoamethyst"
+      },
+      "text": "guide.oneironaut.greatwork.super_budding.3.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "recipe_id_1": "oneironaut:shifting_stabilization/shifting_to_pseudo_shard",
+      "recipe_id_2": "oneironaut:shifting_stabilization/shifting_to_dust",
+      "text": "",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "recipe_id_1": "oneironaut:shifting_stabilization/shifting_to_normal_shard",
+      "recipe_id_2": "oneironaut:shifting_stabilization/shifting_to_charged",
+      "text": "",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "text": "guide.oneironaut.greatwork.super_budding.6.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "recipe_id_1": "oneironaut:endless_phial",
+      "text": "guide.oneironaut.greatwork.super_budding.7.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_8",
+      "recipe_id_1": "oneironaut:bottomless_trinket",
+      "text": "guide.oneironaut.greatwork.super_budding.8.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:craftbottomlesstrinket",
+      "input": "guide.oneironaut.greatwork.super_budding.9.input",
+      "op_id": "oneironaut:craftbottomlesstrinket",
+      "output": "",
+      "text": "guide.oneironaut.greatwork.super_budding.9.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 5,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

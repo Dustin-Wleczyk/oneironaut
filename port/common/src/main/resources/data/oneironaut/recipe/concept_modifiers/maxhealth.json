@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "M": "oneironaut:concept_modifier_empty",
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "A": "minecraft:enchanted_golden_apple",
+    "N": "minecraft:netherite_ingot"
+  },
+  "pattern": [
+    " A ",
+    "PMP",
+    "NAN"
+  ],
+  "result": {
+    "id": "oneironaut:concept_modifier_maxhealth"
+  }
+}

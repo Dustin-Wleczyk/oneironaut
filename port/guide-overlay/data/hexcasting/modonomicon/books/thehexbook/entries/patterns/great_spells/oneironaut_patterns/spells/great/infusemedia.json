@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexcasting:charged_amethyst"
+  },
+  "id": "hexcasting:patterns/great_spells/oneironaut_patterns/spells/great/infusemedia",
+  "name": "hexcasting.action.oneironaut:infusemedia",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:infusemedia",
+      "input": "guide.oneironaut.patterns.spells.great.infusemedia.0.input",
+      "op_id": "oneironaut:infusemedia",
+      "output": "",
+      "text": "guide.oneironaut.patterns.spells.great.infusemedia.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.oneironaut.patterns.spells.great.infusemedia.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

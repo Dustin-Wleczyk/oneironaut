@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "oneironaut:infusemedia",
+    "oneironaut:dimteleport",
+    "oneironaut:erosionshield",
+    "oneironaut:resistdetection",
+    "oneironaut:applynotmissing",
+    "oneironaut:applymindrender",
+    "oneironaut:reviveflayed",
+    "oneironaut:swapspace",
+    "oneironaut:extradimensionaleval"
+  ]
+}

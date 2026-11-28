@@ -1,0 +1,10 @@
+{
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": "oneironaut:monkfruit",
+  "result": {
+    "id": "oneironaut:monkfruit_cooked"
+  },
+  "type": "minecraft:smoking"
+}

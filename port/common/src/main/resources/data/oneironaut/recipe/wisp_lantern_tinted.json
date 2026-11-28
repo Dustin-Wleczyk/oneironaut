@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "minecraft:tinted_glass",
+    "E": "hexcasting:edified_planks",
+    "A": "oneironaut:pseudoamethyst_block",
+    "B": "oneironaut:noosphere_basalt"
+  },
+  "pattern": [
+    "GEG",
+    "GAG",
+    "GBG"
+  ],
+  "result": {
+    "id": "oneironaut:wisp_lantern_tinted"
+  }
+}

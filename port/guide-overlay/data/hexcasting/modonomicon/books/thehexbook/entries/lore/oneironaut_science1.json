@@ -1,0 +1,53 @@
+{
+  "category": "hexcasting:lore",
+  "condition": {
+    "advancement": "oneironaut:lore/science1",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "oneironaut:memory_fragment"
+  },
+  "id": "hexcasting:lore/oneironaut_science1",
+  "name": "oneironaut.advancements.lore.science1",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "oneironaut:lore/science1",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.lore.science1.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:lore/science1",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.oneironaut.lore.science1.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:lore/science1",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.oneironaut.lore.science1.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 9,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

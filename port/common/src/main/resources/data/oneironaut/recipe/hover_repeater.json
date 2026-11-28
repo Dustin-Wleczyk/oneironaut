@@ -1,0 +1,19 @@
+{
+  "key": {
+    "B": "hexcasting:slate_block",
+    "M": "minecraft:phantom_membrane",
+    "P": "oneironaut:pseudoamethyst_shard",
+    "S": "minecraft:shulker_shell",
+    "X": "minecraft:purpur_block"
+  },
+  "pattern": [
+    " P ",
+    "MSM",
+    "BXB"
+  ],
+  "result": {
+    "count": 3,
+    "id": "oneironaut:hover_repeater"
+  },
+  "type": "minecraft:crafting_shaped"
+}

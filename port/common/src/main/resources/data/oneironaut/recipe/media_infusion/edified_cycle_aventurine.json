@@ -1,0 +1,14 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "hexcasting:aventurine_edified_leaves"
+  },
+  "resultType": {
+    "id": "hexcasting:amethyst_edified_leaves",
+    "properties": {
+      "persistent": "true"
+    }
+  },
+  "mediaCost": 10000
+}

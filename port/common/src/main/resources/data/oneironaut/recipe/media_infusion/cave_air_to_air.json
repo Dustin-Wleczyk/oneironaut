@@ -1,0 +1,9 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "minecraft:cave_air"
+  },
+  "resultType": "minecraft:air",
+  "mediaCost": 1000
+}

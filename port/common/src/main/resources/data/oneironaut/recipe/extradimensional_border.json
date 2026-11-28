@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "S": "hexcasting:slate",
+    "C": "minecraft:chorus_fruit",
+    "B": "oneironaut:noosphere_basalt"
+  },
+  "pattern": [
+    "SPS",
+    "CBC",
+    "SPS"
+  ],
+  "result": {
+    "id": "oneironaut:extradimensional_border"
+  }
+}

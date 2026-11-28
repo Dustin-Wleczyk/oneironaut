@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "oneironaut:noosphere_basalt",
+  "result": {
+    "count": 4,
+    "id": "hexcasting:slate"
+  }
+}

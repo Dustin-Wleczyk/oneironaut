@@ -1,0 +1,55 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:ender_chest"
+  },
+  "id": "hexcasting:patterns/great_spells/oneironaut_patterns/spells/great/swap_space",
+  "name": "hexcasting.action.oneironaut:swapspace",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:swapspace",
+      "input": "guide.oneironaut.patterns.spells.great.swap_space.0.input",
+      "op_id": "oneironaut:swapspace",
+      "output": "",
+      "text": "guide.oneironaut.patterns.spells.great.swap_space.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.oneironaut.patterns.spells.great.swap_space.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.oneironaut.patterns.spells.great.swap_space.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "C": "minecraft:popped_chorus_fruit",
+    "M": "minecraft:phantom_membrane",
+    "O": "oneironaut:hex_resistant_block",
+    "P": "oneironaut:pseudoamethyst_block",
+    "S": "hexcasting:slate_block"
+  },
+  "pattern": [
+    "SMS",
+    "OPO",
+    "SCS"
+  ],
+  "result": {
+    "id": "oneironaut:hover_elevator"
+  },
+  "type": "minecraft:crafting_shaped"
+}

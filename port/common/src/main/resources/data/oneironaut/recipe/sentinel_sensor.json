@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "hexcasting:slate_block",
+    "P": "oneironaut:pseudoamethyst_block",
+    "S": "minecraft:sculk_sensor"
+  },
+  "pattern": [
+    "BBB",
+    "PSP",
+    "BBB"
+  ],
+  "result": {
+    "id": "oneironaut:sentinel_sensor"
+  }
+}

@@ -1,0 +1,32 @@
+plugins { id 'hex.acceptance' }
+version = '0.5.0+26.3.1'
+
+apply from: rootProject.file('gradle/production-provider-lock.gradle')
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/java'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    compilerOptions.moduleName = 'oneironaut-platform'
+    source(sourceSets.main.java)
+}
+dependencies {
+    compileOnlyApi project('common')
+}
+neoForge.mods.named('oneironaut') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from commonSources.output.classesDirs
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')
+
+// Ship the corresponding project and asset notices with this addon.
+tasks.named('jar', Jar) { from('credits.md') }

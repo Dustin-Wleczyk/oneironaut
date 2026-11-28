@@ -1,0 +1,90 @@
+{
+  "category": "hexcasting:greatwork",
+  "condition": {
+    "advancement": "oneironaut:enter_noosphere",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:magenta_candle"
+  },
+  "id": "hexcasting:greatwork/oneironaut_sentinel_detection",
+  "name": "oneironaut.entry.sentinel_detection",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.greatwork.sentinel_detection.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "oneironaut:sentinel_sensor",
+      "text": "guide.oneironaut.greatwork.sentinel_detection.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.oneironaut.greatwork.sentinel_detection.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe_id_1": "oneironaut:sentinel_trap",
+      "text": "guide.oneironaut.greatwork.sentinel_detection.3.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:readsentinel",
+      "input": "guide.oneironaut.greatwork.sentinel_detection.4.input",
+      "op_id": "oneironaut:readsentinel",
+      "output": "guide.oneironaut.greatwork.sentinel_detection.4.output",
+      "text": "guide.oneironaut.greatwork.sentinel_detection.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.oneironaut.greatwork.sentinel_detection.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 5,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

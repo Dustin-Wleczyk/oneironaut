@@ -1,0 +1,27 @@
+{
+  "coordinate_scale": 16,
+  "ambient_light": 0.1,
+  "has_skylight": false,
+  "has_ceiling": true,
+  "infiniburn": "#minecraft:infiniburn_overworld",
+  "logical_height": 384,
+  "height": 384,
+  "min_y": -64,
+  "monster_spawn_block_light_limit": 0,
+  "monster_spawn_light_level": 0,
+  "has_ender_dragon_fight": false,
+  "has_fixed_time": true,
+  "default_clock": "minecraft:overworld",
+  "attributes": {
+    "minecraft:gameplay/bed_rule": {
+      "can_set_spawn": "never",
+      "can_sleep": "never",
+      "destroy_on_use": true
+    },
+    "minecraft:gameplay/respawn_anchor_works": false,
+    "minecraft:gameplay/can_start_raid": false,
+    "minecraft:gameplay/piglins_zombify": false,
+    "minecraft:visual/sky_light_factor": 0.0
+  },
+  "skybox": "none"
+}

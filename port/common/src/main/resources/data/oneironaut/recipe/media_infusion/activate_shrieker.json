@@ -1,0 +1,14 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "minecraft:sculk_shrieker"
+  },
+  "resultType": {
+    "id": "minecraft:sculk_shrieker",
+    "properties": {
+      "can_summon": "true"
+    }
+  },
+  "mediaCost": 10000000
+}

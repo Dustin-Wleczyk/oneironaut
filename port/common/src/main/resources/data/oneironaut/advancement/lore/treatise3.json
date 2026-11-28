@@ -1,0 +1,28 @@
+{
+  "parent": "oneironaut:lore/root",
+  "criteria": {
+    "grant": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "oneironaut.advancements.lore.treatise3.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "oneironaut:memory_fragment"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "oneironaut.advancements.lore.treatise3"
+    }
+  },
+  "requirements": [
+    [
+      "grant"
+    ]
+  ]
+}

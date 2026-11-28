@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "M": "oneironaut:concept_modifier_empty",
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "E": "minecraft:ender_eye"
+  },
+  "pattern": [
+    "PPP",
+    "EME",
+    "PPP"
+  ],
+  "result": {
+    "id": "oneironaut:concept_modifier_gtp_drop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [" IC", " II", "I  "],
+  "result": {
+    "id": "oneironaut:spoon_staff"
+  }
+}

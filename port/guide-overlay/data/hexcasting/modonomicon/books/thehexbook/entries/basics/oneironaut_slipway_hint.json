@@ -1,0 +1,46 @@
+{
+  "category": "hexcasting:basics",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:iron_door"
+  },
+  "id": "hexcasting:basics/oneironaut_slipway_hint",
+  "name": "oneironaut.entry.slipway_hint",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.basics.slipway_hint.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "border": false,
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "images": [
+        "oneironaut:textures/book/slipway_hint_image.png"
+      ],
+      "text": "guide.oneironaut.basics.slipway_hint.1.text",
+      "title": "",
+      "type": "modonomicon:image"
+    }
+  ],
+  "sort_number": 6,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

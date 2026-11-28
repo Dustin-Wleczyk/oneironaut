@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "hexcasting:battery",
+    "S": "oneironaut:thought_slurry_bucket",
+    "B": "oneironaut:super_budding",
+    "I": "minecraft:gold_ingot",
+    "G": "minecraft:glass"
+  },
+  "pattern": [
+    "IBI",
+    "GSG",
+    "GPG"
+  ],
+  "result": {
+    "id": "oneironaut:endless_phial"
+  }
+}

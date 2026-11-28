@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "S": "minecraft:stick",
+    "E": "minecraft:echo_shard"
+  },
+  "pattern": [
+    " SC",
+    " ES",
+    "S  "
+  ],
+  "result": {
+    "id": "oneironaut:echo_staff"
+  }
+}

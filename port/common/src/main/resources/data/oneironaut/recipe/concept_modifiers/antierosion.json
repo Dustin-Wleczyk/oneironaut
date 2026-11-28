@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "M": "oneironaut:concept_modifier_empty",
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "Q": "hexcasting:quenched_allay",
+    "N": "minecraft:netherite_ingot"
+  },
+  "pattern": [
+    "PNP",
+    "QMQ",
+    "PNP"
+  ],
+  "result": {
+    "id": "oneironaut:concept_modifier_antierosion"
+  }
+}

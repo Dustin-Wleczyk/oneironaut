@@ -1,0 +1,9 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "minecraft:damaged_anvil"
+  },
+  "resultType": "minecraft:chipped_anvil",
+  "mediaCost": 1000000
+}

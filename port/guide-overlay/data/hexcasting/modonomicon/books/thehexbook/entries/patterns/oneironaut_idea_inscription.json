@@ -1,0 +1,142 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "oneironaut:enter_noosphere",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexcasting:scroll_medium"
+  },
+  "id": "hexcasting:patterns/oneironaut_idea_inscription",
+  "name": "oneironaut.entry.idea_inscription",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.patterns.idea_inscription.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.oneironaut.patterns.idea_inscription.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:writeidea",
+      "input": "guide.oneironaut.patterns.idea_inscription.2.input",
+      "op_id": "oneironaut:writeidea",
+      "output": "",
+      "text": "guide.oneironaut.patterns.idea_inscription.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:readidea",
+      "input": "guide.oneironaut.patterns.idea_inscription.3.input",
+      "op_id": "oneironaut:readidea",
+      "output": "guide.oneironaut.patterns.idea_inscription.3.output",
+      "text": "guide.oneironaut.patterns.idea_inscription.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:readideatime",
+      "input": "guide.oneironaut.patterns.idea_inscription.4.input",
+      "op_id": "oneironaut:readideatime",
+      "output": "guide.oneironaut.patterns.idea_inscription.4.output",
+      "text": "guide.oneironaut.patterns.idea_inscription.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:readideawriter",
+      "input": "guide.oneironaut.patterns.idea_inscription.5.input",
+      "op_id": "oneironaut:readideawriter",
+      "output": "guide.oneironaut.patterns.idea_inscription.5.output",
+      "text": "guide.oneironaut.patterns.idea_inscription.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_deep_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "text": "guide.oneironaut.patterns.idea_inscription.6.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_deep_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "text": "guide.oneironaut.patterns.idea_inscription.7.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:writeidea_entity",
+      "input": "guide.oneironaut.patterns.idea_inscription.8.input",
+      "op_id": "oneironaut:writeidea_entity",
+      "output": "",
+      "text": "guide.oneironaut.patterns.idea_inscription.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:enter_noosphere",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:releaseidea_entity",
+      "input": "guide.oneironaut.patterns.idea_inscription.9.input",
+      "op_id": "oneironaut:releaseidea_entity",
+      "output": "guide.oneironaut.patterns.idea_inscription.9.output",
+      "text": "guide.oneironaut.patterns.idea_inscription.9.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 14,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

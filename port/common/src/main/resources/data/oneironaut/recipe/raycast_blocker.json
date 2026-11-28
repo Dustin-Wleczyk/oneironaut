@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "hexcasting:slate_block",
+    "P": "oneironaut:pseudoamethyst_shard"
+  },
+  "pattern": [
+    " P ",
+    "PSP",
+    " P "
+  ],
+  "result": {
+    "id": "oneironaut:raycast_blocker"
+  }
+}

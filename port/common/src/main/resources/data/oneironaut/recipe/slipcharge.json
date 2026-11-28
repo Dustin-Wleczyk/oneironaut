@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "hexcasting:slate_block",
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "T": "minecraft:tnt",
+    "Q": "hexcasting:quenched_allay",
+    "N": "minecraft:netherite_ingot"
+  },
+  "pattern": [
+    "NPN",
+    "PTP",
+    "QSQ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "oneironaut:spacebomb"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hexal:freeze",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "oneironaut:thought_slurry"
+  },
+  "result": "oneironaut:media_ice"
+}

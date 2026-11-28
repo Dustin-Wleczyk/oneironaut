@@ -1,0 +1,109 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:end_portal_frame"
+  },
+  "id": "hexcasting:patterns/oneironaut_dim_iotas",
+  "name": "oneironaut.entry.dim_iotas",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.patterns.dim_iotas.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getdim1",
+      "input": "",
+      "op_id": "oneironaut:getdim1",
+      "output": "guide.oneironaut.patterns.dim_iotas.1.output",
+      "text": "guide.oneironaut.patterns.dim_iotas.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getdim2",
+      "input": "",
+      "op_id": "oneironaut:getdim2",
+      "output": "guide.oneironaut.patterns.dim_iotas.2.output",
+      "text": "guide.oneironaut.patterns.dim_iotas.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getdim/overworld",
+      "input": "",
+      "op_id": "oneironaut:getdim/overworld",
+      "output": "guide.oneironaut.patterns.dim_iotas.3.output",
+      "text": "guide.oneironaut.patterns.dim_iotas.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getdim/nether",
+      "input": "",
+      "op_id": "oneironaut:getdim/nether",
+      "output": "guide.oneironaut.patterns.dim_iotas.4.output",
+      "text": "guide.oneironaut.patterns.dim_iotas.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getdimheight",
+      "input": "guide.oneironaut.patterns.dim_iotas.5.input",
+      "op_id": "oneironaut:getdimheight",
+      "output": "guide.oneironaut.patterns.dim_iotas.5.output",
+      "text": "guide.oneironaut.patterns.dim_iotas.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getdimscale",
+      "input": "guide.oneironaut.patterns.dim_iotas.6.input",
+      "op_id": "oneironaut:getdimscale",
+      "output": "guide.oneironaut.patterns.dim_iotas.6.output",
+      "text": "guide.oneironaut.patterns.dim_iotas.6.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

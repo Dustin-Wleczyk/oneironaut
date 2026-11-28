@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "oneironaut:shifting_pseudoamethyst",
+    "hexcasting:amethyst_dust"
+  ],
+  "result": {
+    "count": 31,
+    "id": "hexcasting:amethyst_dust"
+  }
+}

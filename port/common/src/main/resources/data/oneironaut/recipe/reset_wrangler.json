@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "oneironaut:wisp_capture_device"
+  ],
+  "result": {
+    "id": "oneironaut:wisp_capture_device"
+  }
+}

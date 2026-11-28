@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": "minecraft:tool/can_silk_touch",
+              "name": "oneironaut:pseudoamethyst_block"
+            },
+            {
+              "type": "minecraft:item",
+              "modifier": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 2.0
+                  },
+                  "type": "minecraft:set_count"
+                },
+                {
+                  "enchantment": "minecraft:fortune",
+                  "formula": "minecraft:uniform_bonus_count",
+                  "parameters": {
+                    "bonusMultiplier": 1
+                  },
+                  "type": "minecraft:apply_bonus"
+                },
+                {
+                  "limit": {
+                    "max": 4.0,
+                    "min": 1.0
+                  },
+                  "type": "minecraft:limit_count"
+                },
+                {
+                  "type": "minecraft:explosion_decay"
+                }
+              ],
+              "name": "oneironaut:pseudoamethyst_shard"
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

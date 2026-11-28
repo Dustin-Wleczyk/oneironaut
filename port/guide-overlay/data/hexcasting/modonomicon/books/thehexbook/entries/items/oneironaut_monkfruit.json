@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "oneironaut:monkfruit"
+  },
+  "id": "hexcasting:items/oneironaut_monkfruit",
+  "name": "item.oneironaut.monkfruit",
+  "pages": [
+    {
+      "id": "page_0",
+      "text": "guide.oneironaut.items.monkfruit.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "id": "page_1",
+      "recipe_id_1": "oneironaut:monkfruit_sugar",
+      "text": "guide.oneironaut.items.monkfruit.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "id": "page_2",
+      "text": "guide.oneironaut.items.monkfruit.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "id": "page_3",
+      "recipe_id_1": "oneironaut:mind_scalpel",
+      "text": "guide.oneironaut.items.monkfruit.3.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,15 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "minecraft:chorus_flower"
+  },
+  "resultType": {
+    "id": "minecraft:chorus_flower",
+    "properties": {
+      "age": "0",
+      "eternal": "true"
+    }
+  },
+  "mediaCost": 100000
+}

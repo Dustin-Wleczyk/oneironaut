@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "oneironaut:shifting_pseudoamethyst",
+    "P": "oneironaut:pseudoamethyst_shard",
+    "B": "hexcasting:slate_block",
+    "H": "oneironaut:hex_resistant_block"
+  },
+  "pattern": [
+    "BSB",
+    "PHP",
+    "BPB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "oneironaut:slipwaysuppressor"
+  }
+}

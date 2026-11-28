@@ -1,0 +1,14 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "oneironaut:spacebomb"
+  },
+  "resultType": {
+    "properties": {
+      "energized": "true"
+    },
+    "id": "oneironaut:spacebomb"
+  },
+  "mediaCost": 2000000000
+}

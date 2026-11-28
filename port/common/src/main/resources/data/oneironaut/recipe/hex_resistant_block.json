@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "O": "minecraft:obsidian",
+    "P": "oneironaut:pseudoamethyst_shard"
+  },
+  "pattern": [
+    " P ",
+    "POP",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "oneironaut:hex_resistant_block"
+  }
+}

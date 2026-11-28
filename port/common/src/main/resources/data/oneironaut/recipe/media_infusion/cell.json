@@ -1,0 +1,9 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "oneironaut:media_gel"
+  },
+  "resultType": "oneironaut:cell",
+  "mediaCost": 10000
+}

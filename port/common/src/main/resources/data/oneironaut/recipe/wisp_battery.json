@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "hexcasting:battery",
+    "S": "hexcasting:slate_block",
+    "A": "oneironaut:pseudoamethyst_block",
+    "W": "#oneironaut:wisp_lanterns"
+  },
+  "pattern": [
+    "AWA",
+    "SPS",
+    "SSS"
+  ],
+  "result": {
+    "id": "oneironaut:wisp_battery"
+  }
+}

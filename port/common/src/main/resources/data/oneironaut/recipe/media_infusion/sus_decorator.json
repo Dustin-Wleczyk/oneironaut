@@ -1,0 +1,9 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:tag",
+    "tag": "#oneironaut:conceptdecorators"
+  },
+  "resultType": "oneironaut:concept_modifier_sus",
+  "mediaCost": 100000
+}

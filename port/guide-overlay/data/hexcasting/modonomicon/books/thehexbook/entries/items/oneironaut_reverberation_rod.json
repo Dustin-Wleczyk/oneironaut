@@ -1,0 +1,224 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "oneironaut:unlock_rod",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "oneironaut:reverberation_rod"
+  },
+  "id": "hexcasting:items/oneironaut_reverberation_rod",
+  "name": "item.oneironaut.reverberation_rod",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.oneironaut.items.reverberation_rod.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "oneironaut:reverberation_rod",
+      "text": "guide.oneironaut.items.reverberation_rod.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:craftrod",
+      "input": "guide.oneironaut.items.reverberation_rod.2.input",
+      "op_id": "oneironaut:craftrod",
+      "output": "",
+      "text": "guide.oneironaut.items.reverberation_rod.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getrodlook",
+      "input": "",
+      "op_id": "oneironaut:getrodlook",
+      "output": "guide.oneironaut.items.reverberation_rod.3.output",
+      "text": "guide.oneironaut.items.reverberation_rod.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getrodpos",
+      "input": "",
+      "op_id": "oneironaut:getrodpos",
+      "output": "guide.oneironaut.items.reverberation_rod.4.output",
+      "text": "guide.oneironaut.items.reverberation_rod.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:getrodstamp",
+      "input": "",
+      "op_id": "oneironaut:getrodstamp",
+      "output": "guide.oneironaut.items.reverberation_rod.5.output",
+      "text": "guide.oneironaut.items.reverberation_rod.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:delayrod",
+      "input": "guide.oneironaut.items.reverberation_rod.6.input",
+      "op_id": "oneironaut:delayrod",
+      "output": "",
+      "text": "guide.oneironaut.items.reverberation_rod.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:haltrod",
+      "input": "",
+      "op_id": "oneironaut:haltrod",
+      "output": "",
+      "text": "guide.oneironaut.items.reverberation_rod.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:resetrod",
+      "input": "guide.oneironaut.items.reverberation_rod.8.input",
+      "op_id": "oneironaut:resetrod",
+      "output": "",
+      "text": "guide.oneironaut.items.reverberation_rod.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:writerodram",
+      "input": "guide.oneironaut.items.reverberation_rod.9.input",
+      "op_id": "oneironaut:writerodram",
+      "output": "",
+      "text": "guide.oneironaut.items.reverberation_rod.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:readrodram",
+      "input": "",
+      "op_id": "oneironaut:readrodram",
+      "output": "guide.oneironaut.items.reverberation_rod.10.output",
+      "text": "guide.oneironaut.items.reverberation_rod.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:queryrod",
+      "input": "",
+      "op_id": "oneironaut:queryrod",
+      "output": "guide.oneironaut.items.reverberation_rod.11.output",
+      "text": "guide.oneironaut.items.reverberation_rod.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:writerodramremote",
+      "input": "guide.oneironaut.items.reverberation_rod.12.input",
+      "op_id": "oneironaut:writerodramremote",
+      "output": "",
+      "text": "guide.oneironaut.items.reverberation_rod.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:readrodramremote",
+      "input": "",
+      "op_id": "oneironaut:readrodramremote",
+      "output": "guide.oneironaut.items.reverberation_rod.13.output",
+      "text": "guide.oneironaut.items.reverberation_rod.13.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "oneironaut:rodloopactive",
+      "input": "",
+      "op_id": "oneironaut:rodloopactive",
+      "output": "guide.oneironaut.items.reverberation_rod.14.output",
+      "text": "guide.oneironaut.items.reverberation_rod.14.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "oneironaut:unlock_rod",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_15",
+      "recipe_id_1": "oneironaut:echo_staff",
+      "text": "guide.oneironaut.items.reverberation_rod.15.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    }
+  ],
+  "sort_number": 6,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

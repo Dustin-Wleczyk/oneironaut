@@ -1,0 +1,9 @@
+{
+  "type": "oneironaut:infuse",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "minecraft:soul_lantern"
+  },
+  "resultType": "minecraft:lantern",
+  "mediaCost": 50000
+}

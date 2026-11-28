@@ -1,0 +1,8 @@
+{
+  "type": "oneironaut:block_blob",
+  "mainblockid": "oneironaut:media_ice",
+  "size": 8,
+  "squish": 1,
+  "falloff": 5,
+  "immersion": 8
+}

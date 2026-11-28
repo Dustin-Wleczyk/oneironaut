@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hexcasting:trinket",
+    "minecraft:slime_ball",
+    "minecraft:paper",
+    "oneironaut:endless_phial"
+  ],
+  "result": {
+    "count": 1,
+    "id": "oneironaut:bottomless_trinket"
+  }
+}

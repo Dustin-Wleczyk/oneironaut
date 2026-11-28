@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "oneironaut:shifting_pseudoamethyst",
+    "oneironaut:pseudoamethyst_shard"
+  ],
+  "result": {
+    "count": 5,
+    "id": "oneironaut:pseudoamethyst_shard"
+  }
+}

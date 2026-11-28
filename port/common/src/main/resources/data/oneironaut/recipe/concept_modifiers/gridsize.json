@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "M": "oneironaut:concept_modifier_empty",
+    "P": "oneironaut:shifting_pseudoamethyst",
+    "L": "hexcasting:lens"
+  },
+  "pattern": [
+    "PPP",
+    "LML",
+    "PPP"
+  ],
+  "result": {
+    "id": "oneironaut:concept_modifier_gridsize"
+  }
+}
