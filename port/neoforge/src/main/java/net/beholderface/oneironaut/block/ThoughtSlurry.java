@@ -36,6 +36,7 @@ public final class ThoughtSlurry {
 
     private static final DeferredHolder<FluidType, FluidType> TYPE = TYPES.register(ID, () -> new FluidType(FluidType.Properties.create()
             .descriptionId("block.oneironaut.thought_slurry")
+            .isWaterLike(true)
             .motionScale(0.014)
             .canConvertToSource(true)
             .supportsBoating(true)
