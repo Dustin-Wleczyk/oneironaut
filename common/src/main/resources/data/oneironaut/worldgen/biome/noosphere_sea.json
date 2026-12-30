@@ -1,18 +1,8 @@
 {
-  "carvers": {},
-  "downfall" : 0.1,
+  "carvers": [],
+  "downfall": 0.1,
   "effects": {
-    "fog_color": 11433168,
-    "sky_color": 1376290,
-    "water_color": 4146916,
-    "water_fog_color": 8204458,
-    "particle": {
-      "probability": 0.0025,
-      "options": {
-        "type": "hexcasting:conjure_particle",
-        "color": 8204458
-      }
-    }
+    "water_color": "#3f46e4"
   },
   "features": [
     [
@@ -38,7 +28,10 @@
     []
   ],
   "has_precipitation": false,
-  "spawn_costs": {},
-  "spawners": {},
-  "temperature": 0.4
+  "temperature": 0.4,
+  "attributes": {
+    "minecraft:visual/sky_color": "#150022",
+    "minecraft:visual/fog_color": "#ae74d0",
+    "minecraft:visual/water_fog_color": "#7d30aa"
+  }
 }

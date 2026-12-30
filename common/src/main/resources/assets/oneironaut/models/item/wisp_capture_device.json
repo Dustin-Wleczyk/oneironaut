@@ -1,13 +1,5 @@
 {
   "parent": "minecraft:item/generated",
-  "overrides": [
-    {
-      "model": "oneironaut:item/wisp_capture_device_filled",
-      "predicate": {
-        "oneironaut:contains_wisp": 0.99
-      }
-    }
-  ],
   "textures": {
     "layer0": "oneironaut:item/wisp_capture_device_empty"
   }

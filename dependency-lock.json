@@ -1,0 +1,37 @@
+[
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0+26.3.r35.2c710261421d",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0+26.3.r35.2c710261421d/hexcasting-1.0.0+26.3.r35.2c710261421d.jar",
+    "sha256": "2c710261421dbd414c0f42f3c8608d163094c44f21bc006636b058e0a606c850"
+  },
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0+26.3.r35.2c710261421d",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0+26.3.r35.2c710261421d/hexcasting-1.0.0+26.3.r35.2c710261421d.pom",
+    "sha256": "3e1793d25e0f3c43c74c60f219a07e8e478278f60b659ceb9c74e299e367fe30"
+  },
+  {
+    "coordinate": "org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5",
+    "path": "org/hexcasting/addons/fixture/moreiotas/0.1.2+26.3.1.r34.b22010d34be5/moreiotas-0.1.2+26.3.1.r34.b22010d34be5.jar",
+    "sha256": "b22010d34be5f102fb53a581b61bb2f2c98eaa11b4a68b5012c503daca08ea74",
+    "scope": "oneironaut-runtime",
+    "runtimeName": "moreiotas-0.1.2+26.3.1.jar"
+  },
+  {
+    "coordinate": "maven.modrinth:geckolib:5.5.7",
+    "path": "maven/modrinth/geckolib/5.5.7/geckolib-5.5.7.jar",
+    "runtimeName": "geckolib-5.5.7.jar",
+    "scope": "oneironaut-runtime",
+    "sha256": "0ec0677c0e2f24fd5925aabe999dd2af2393662a26b16b00f688cf38838b08e3",
+    "compile": false,
+    "acceptanceCompile": false
+  },
+  {
+    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.r34.568681200796",
+    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.r34.568681200796/hexal-0.3.1+26.3.1.r34.568681200796.jar",
+    "runtimeName": "hexal-0.3.1+26.3.1.jar",
+    "sha256": "568681200796bc2a7eb120f59e48745a5f966120b8f9268e5eb5c75f929b2704",
+    "scope": "oneironaut-runtime"
+  }
+]

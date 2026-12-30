@@ -1,4 +1,5 @@
 {
+  "oneironaut.wisp_battery.media": "%s dust of media",
   "this.is.a.comment.1": "Pattern names--------------------------------------------------------------------------------------------",
   "hexcasting.action.oneironaut:getdim1": "Spatial Reflection",
   "hexcasting.action.oneironaut:getdim2": "Spatial Reflection II",
@@ -43,7 +44,6 @@
   "hexcasting.action.oneironaut:extradimensionaleval": "Heimdall's Gambit",
   "hexcasting.action.oneironaut:shiftsentinel": "Shift Sentinel",
   "hexcasting.action.oneironaut:erosionshield": "Stabilize Matter",
-
   "this.is.a.comment.2": "Block/Item names--------------------------------------------------------------------------------------------",
   "item.oneironaut.pseudoamethyst_shard": "Pseudoamethyst Shard",
   "item.oneironaut.shifting_pseudoamethyst": "Shifting Pseudoamethyst",
@@ -69,7 +69,6 @@
   "item.oneironaut.rending_thorns": "Rending Thorns",
   "item.oneironaut.library_card": "Akashic Library Card",
   "item.oneironaut.rift_residue": "Rift Residue",
-
   "block.oneironaut.noosphere_gate": "Inscrutable Rift",
   "block.oneironaut.pseudoamethyst_block": "Pseudoamethyst Block",
   "block.oneironaut.insubstantial_pseudoamethyst_block": "Insubstantial Pseudoamethyst Block",
@@ -130,9 +129,7 @@
   "block.oneironaut.concept_decorator_color.green": "Green Concept Decoration",
   "block.oneironaut.concept_decorator_color.red": "Red Concept Decoration",
   "block.oneironaut.concept_decorator_color.black": "Black Concept Decoration",
-
   "fluid.oneironaut.thought_slurry": "Thought Slurry",
-
   "this.is.a.comment.3": "Book entry titles--------------------------------------------------------------------------------------------",
   "oneironaut.entry.dim_iotas": "Dimension Iotas",
   "oneironaut.entry.status_iotas": "Status Iotas",
@@ -153,7 +150,6 @@
   "oneironaut.entry.heimdall": "Transdimensional Casting",
   "oneironaut.entry.slipwaymanipulation": "Slipway Manipulation",
   "oneironaut.entry.deep_noosphere_main": "A Hostile Realm",
-
   "this.is.a.comment.4": "Book pages--------------------------------------------------------------------------------------------",
   "oneironaut.page.spaceswap.1": "Accepts two lists of two vectors, to define two cuboids, and a Spatial Imprint. These cuboids must have the exact same dimensions and rotation.",
   "oneironaut.page.spaceswap.2": "I'm not quite sure what this one is supposed to do, it's always yelling at me about special dimensions. Perhaps it needs to use this special dimension as an intermediary?",
@@ -178,7 +174,6 @@
   "oneironaut.page.wisp_lanterns.5": "Using similar principles, I've designed a device to capture and release wisps, though it does not work on wandering wisps due to their instability.$(br2)Capturing one of my own wisps always consumes one amethyst shard from its battery, and capturing someone else's costs half again as much media as it contains. To capture a wisp, I must simply use the empty item on it, and it will be sucked into the housing(stored media permitting).",
   "oneironaut.page.wisp_lanterns.6": "When releasing a cyclic wisp, it is placed on the side of the block I use the item on. Projectile wisps are launched from my face, retaining their previous speed (but not direction). To discard a contained wisp, I need only use the item while crouching.",
   "oneironaut.page.wisp_lanterns.7": "To initalize the device's media battery, I must use it on one of my own wisps, which will irretrievably consume it and set the battery's capacity to the wisp's stored media value, rounded up to the nearest dust. Should I wish to reset this (along with everything else about the device), I can simply place it in a crafting grid on its own.",
-
   "oneironaut.page.noosphere_materials.1": "A strange fluid which agitates media entering it, preventing crystal formation. Stimulates my mind in pleasing ways when I immerse myself in it.$(br2)I keep finding scraps of paper floating in it. Maybe if I looked hard enough, I could find something interesting.",
   "oneironaut.page.noosphere_materials.2": "A rock which is primarily composed of media, somehow. Can be used to craft spell circle blocks.",
   "oneironaut.page.noosphere_materials.3.title": "Pseudoamethyst",
@@ -268,9 +263,7 @@
   "oneironaut.page.lore.science1.1": "$(o)\"What is this and how do I get rid of it?\"$()$(br)A question asked by many people upon their first encounter with a slipway. I don't have a good answer for the second part of the question, but I believe I can provide a satisfactory response to the first.$(br)From what I can tell, a slipway is a tiny hole in space, the other side of which is the media realm known as the Noosphere.",
   "oneironaut.page.lore.science1.2": "The wisp-like phenomena that emerge from it are formed when the vast ambient media of the Noosphere attempts to rush through the hole (much like gas leaking into a near-vacuum) and gets tangled in a manner similar to how wisp-summoning spells weave the media which they consume.",
   "oneironaut.page.lore.science1.3": "Additionally, it seems that slipways have a sort of barrier over the entrance, preventing any matter from passing through. If this barrier could be pierced, and the hole expanded, the slipway would become capable of absorbing matter into the noosphere. It would also cease producing wisps, as the media coming through would do so far more slowly, and thus not be agitated and tangled. If one were to attempt this, they would have to be careful not to widen it too greatly, or they would risk the surrounding area being absorbed into the noosphere.",
-
   "not.real.translation.key.1": "TODO: Add a structure that is implied to be part of a laboratory that has been ripped from the overworld by an engorged gateway",
-
   "oneironaut.page.lore.science2.1": "What a strange place. The liquid that comprises the ocean here is not much denser than water, but small islands float in it despite being comprised of a rock similar in density to ordinary basalt. What's more, everything seems strangely ephemeral, like a dream. But how could this be a dream, when I am more lucid than I've ever been before?",
   "oneironaut.page.lore.science2.2": "It seems this great lucidity is a product of the ambient media present here, lubricating my thoughts. These media levels even exceed those present at the cores of wisps, reducing their innate decay to infinitesimal levels. Interestingly, this has no effect on wisps which bear an imprint of someone else's soul, preventing me from using wisps as indefinite truename storage.$(br)This ambient media even leaks through sufficiently-large dimensional rifts, preserving wisps on the other side as long as they remain within a certain range of the rift.",
   "oneironaut.page.lore.science3.1": "This crystal is quite fascinating. An object formed from pure media, orders of magnitude denser than conventional conjured blocks, or even the condensed media crystals that some of my colleagues at the library have been studying. It doesn't even contain the trace amounts of silicon dioxide found in amethyst of similar media density. And when I leave it unattended for a while, dust collects in fractalline patterns, as if the crystal bears a passive spell-like effect.",
@@ -285,7 +278,7 @@
   "oneironaut.page.hover_elevator.1": "By combining materials native to the noosphere with certain ingredients associated with levitation, I can create a device which produces streams of propulsive energy capable of carrying me along them, with minimal risk of falling. To use it, it must be placed facing directly towards another one (which must be facing it in turn). Once I've done this, both ends must be activated with a",
   "oneironaut.page.hover_elevator.2": "redstone signal, and the energy stream will form between the paired emitters, assuming they are within range of each other (64 meters horizontally, or 128 vertically). By stepping into the stream, I will be held in place until I look towards either end of the stream, at which point I will be accelerated in that direction until I hit a maximum speed proportional to how closely my vision parallels the stream. Crouching causes the stream to hold me in place regardless of my gaze.",
   "oneironaut.page.hover_elevator.3": "$(o)Best to don some long fall boots the first time I try these.",
-  "oneironaut.page.hover_elevator.meme":"$(o)Bad and naughty hexcasters get sent to the hover cube.",
+  "oneironaut.page.hover_elevator.meme": "$(o)Bad and naughty hexcasters get sent to the hover cube.",
   "oneironaut.page.hover_elevator.4": "Additionally, I can create a repeater capable of extending the range of the emitters when placed between them, such that the stream can continue on as if it had just left the emitter. Of course, such an extension requires more powerful components, and even then the stream can only be extended by three repeaters before it becomes too unstable to form.",
   "oneironaut.page.hover_elevator.5": "Fortunately, this device seems to be rather immaterial for some reason, and I can pass straight through it without having to carefully twist around it in the stream.$(br)$(o)No, it does not make the stream pause for a moment before continuing.",
   "oneironaut.page.flayrevival.1": "I've long been frustrated with the uselessness of the empty husk you get after flaying a villager (or nearly killing something using $(l:items/mindrender)Mind Render$(/l)). While there $(o)are$() a few tasks for which they can conduct themselves adequately, these are largely things which even simple beasts would be suitable for. Fortunately, I've discovered a spell capable of bestowing some measure of cognition upon these husks.",
@@ -310,10 +303,8 @@
   "oneironaut.page.slipwaymanipulation.5": "If I $(o)do$() want to remove it altogether, I can apply a villager's mind to the suppressed slipway as a sort of plug on the other side of the rift, where it will continuously mend the fraying frabric of spacetime.",
   "oneironaut.page.slipwaymanipulation.6": "This process produces a kind of residue, with esoteric properties.",
   "oneironaut.page.slipwaymanipulation.7": "An energy field which seems to extend across several dimensions, originating from one that greatly taxes my mind to contemplate.$(br2)$(o)It's smaller than my head, so it should be safe to consume...",
-
   "oneironaut.page.deep_noosphere_main.1": "The noosphere is an inhospitable waste, but this place is actively dangerous. The fluid pressure is one thing, but the media is so energetic that it eats straight through most matter, and causes minds to fray like poorly-woven cloth.$(br2)If I am to survive here, I will require novel methods.",
   "oneironaut.page.deep_noosphere_main.2": "While this place is extremely dangerous, it does have some useful properties. For one thing, distance is scaled by a factor of sixteen, so traversing one meter in here is equal to sixteen in most other realms.",
-
   "this.is.a.comment.5": "Advancements--------------------------------------------------------------------------------------------",
   "oneironaut.advancements.noosphere.enter": "A Realm of Thought and Dream",
   "oneironaut.advancements.noosphere.enter.description": "Enter the Noosphere",
@@ -345,7 +336,6 @@
   "oneironaut.advancements.unflay.description": "Surely you weren't going to just throw that away!",
   "oneironaut.advancements.ouchie": "Ouch!",
   "oneironaut.advancements.ouchie.description": "What did you expect?",
-
   "this.is.a.comment.6": "Mishaps--------------------------------------------------------------------------------------------",
   "hexcasting.mishap.oneironaut:badcuboid.mismatch": "Supplied cuboids are dissimilar.",
   "hexcasting.mishap.oneironaut:badcuboid.toobig": "Supplied cuboids are too big.",
@@ -373,7 +363,6 @@
   "oneironaut.mishap.invalid_value.class.badentitykey": "an enlightened player or a flayed villager",
   "oneironaut.mishap.invalid_value.class.nolistsallowed": "a non-list iota",
   "oneironaut.mishap.invalid_value.class.entitytypelistplease": "a list of entity types",
-
   "this.is.a.comment.7": "Other---------------------------------------------------------------------------------------------",
   "hexcasting.iota.oneironaut:dim": "Dimension",
   "hexcasting.iota.oneironaut:dim.desc": "a spatial imprint",
@@ -395,7 +384,6 @@
   "oneironaut.tooltip.wispcapturedevice.uninitialized": "Media reservoir has not been initialized.",
   "text.oneironaut.lorem_ipsum": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
   "oneironaut.tooltip.lich_media_amount": "Reservoir contains: %s/%s (%s)",
-
   "oneironaut.conceptmodifier.falsy": "Player Reference Modifier: Falsy",
   "oneironaut.conceptmodifier.ref_comparison": "Player Reference Modifier: Comparison",
   "oneironaut.conceptmodifier.gtp_splat": "GTP Drop Reduction",
@@ -405,12 +393,11 @@
   "oneironaut.conceptmodifier.totem": "Undying",
   "oneironaut.conceptmodifier.attribute": "Attribute Modifier",
   "oneironaut.conceptmodifier.stack_limit": "Increased Stack Limit",
-
   "oneironaut.conceptmodifier.attribute.overlay.positive": "Increases %s by %s%%",
   "oneironaut.conceptmodifier.attribute.overlay.negative": "Reduces %s by %s%%",
-
   "oneironaut.conceptmodifier.nocore": "No concept core detected. Modifier will be nonfunctional until broken and replaced on a core.",
   "oneironaut.conceptmodifier.nomodifier": "Concept modifier could not be initialized.",
   "oneironaut.conceptmodifier.lens.potency": "Potency: %s",
-  "oneironaut.conceptmodifier.lens.comparison": "Compares as: %s"
+  "oneironaut.conceptmodifier.lens.comparison": "Compares as: %s",
+  "hexcasting.mishap.bad_location.oneironaut.uninfusable": "That location cannot be infused."
 }

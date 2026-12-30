@@ -43,7 +43,6 @@
   "hexcasting.action.oneironaut:extradimensionaleval": "海姆达尔之策略",
   "hexcasting.action.oneironaut:shiftsentinel": "挪移哨卫",
   "hexcasting.action.oneironaut:erosionshield": "稳定物质",
-
   "this.is.a.comment.2": "Block/Item names--------------------------------------------------------------------------------------------",
   "item.oneironaut.pseudoamethyst_shard": "伪紫水晶碎片",
   "item.oneironaut.shifting_pseudoamethyst": "易形伪紫水晶",
@@ -69,7 +68,6 @@
   "item.oneironaut.rending_thorns": "裂识荆棘",
   "item.oneironaut.library_card": "阿卡夏借书证",
   "item.oneironaut.rift_residue": "裂隙残余物",
-
   "block.oneironaut.noosphere_gate": "神秘裂口",
   "block.oneironaut.pseudoamethyst_block": "伪紫水晶块",
   "block.oneironaut.insubstantial_pseudoamethyst_block": "非物质伪紫水晶块",
@@ -130,9 +128,7 @@
   "block.oneironaut.concept_decorator_color.green": "绿色概念装饰件",
   "block.oneironaut.concept_decorator_color.red": "红色概念装饰件",
   "block.oneironaut.concept_decorator_color.black": "黑色概念装饰件",
-
   "fluid.oneironaut.thought_slurry": "思维浆液",
-
   "this.is.a.comment.3": "Book entry titles--------------------------------------------------------------------------------------------",
   "oneironaut.entry.dim_iotas": "维度 Iota",
   "oneironaut.entry.status_iotas": "状态 Iota",
@@ -153,7 +149,6 @@
   "oneironaut.entry.heimdall": "跨维度施法",
   "oneironaut.entry.slipwaymanipulation": "质道操纵",
   "oneironaut.entry.deep_noosphere_main": "危机四伏的领域",
-
   "this.is.a.comment.4": "Book pages--------------------------------------------------------------------------------------------",
   "oneironaut.page.spaceswap.1": "接受均由两个向量组成的两个列表，用于定义两个长方体，以及一个空间印记。所定义的长方体必须保证尺寸与朝向一致。",
   "oneironaut.page.spaceswap.2": "我不太清楚这个图案具体能做什么，它总是对我喊着什么“特殊维度”。也许它需要这种特殊维度作为中介？",
@@ -178,7 +173,6 @@
   "oneironaut.page.wisp_lanterns.5": "参照类似原理，我设计了一种能够捕获和释放咒灵的设备；不过由于游走咒灵不够稳定，这种设备对它们无效。$(br2)捕获我自己的咒灵会从其储库中消耗 1 个紫水晶碎片，捕获他人的咒灵消耗相当于 1.5 倍咒灵中媒质量的媒质。直接对咒灵使用空设备即可捕获它，但需要设备自身有足量媒质。",
   "oneironaut.page.wisp_lanterns.6": "释放循环型咒灵时，它会出现在所指方块的旁边。弹射式咒灵则会从我的脸前发射出去，保留捕获前速度（方向不保留）。潜行时使用物品，即可丢弃存储的咒灵。",
   "oneironaut.page.wisp_lanterns.7": "初始化此装置的媒质储库时，需手持后对我自己的咒灵使用。该咒灵会消散且无法召回，装置的媒质容量会设为与该咒灵一致，按紫水晶粉向上取整。若需重设此数据（以及其他所有数据与配置），将其单独放在合成方格中合成即可。",
-
   "oneironaut.page.noosphere_materials.1": "一种奇怪的流体，会搅混进入其中的媒质，并阻止晶体的形成。浸在其中时，它会以愉悦的方式刺激我的意识。$(br2)我总能在这种流体中发现四处漂浮的碎纸。也许只要细致研究，就能发现有意思的东西。",
   "oneironaut.page.noosphere_materials.2": "主要由媒质构成的岩石，原理不明。可合成法术环方块。",
   "oneironaut.page.noosphere_materials.3.title": "伪紫水晶",
@@ -268,9 +262,7 @@
   "oneironaut.page.lore.science1.1": "$(o)“这是什么？我该怎么把它弄走？”$()$(br)大多数人在第一次遇见质道时都会产生这些疑问。我对第二个问题暂时没有答案，但回答第一个问题还是可以的。$(br)就我所知，质道是空间中的微小孔洞，其另一侧是称作“智识界”的媒质界。",
   "oneironaut.page.lore.science1.2": "质道中逸散的类咒灵现象是智识界中巨量的环境媒质试图迅速通过孔洞的结果（就像是气体扩散入接近真空的空间），这些媒质的纠缠卷绕方式与召唤咒灵法术中编织供咒灵消耗的媒质的方式类似。",
   "oneironaut.page.lore.science1.3": "此外，质道的入口处似乎存在某种屏障，任何物质都会被阻挡不得通过。如果这一屏障可被穿透，孔洞可被扩展，质道就可将物质吸收入智识界。这么做后质道不会再产生咒灵，是媒质的通过速度大大降低，不会再受扰动而缠绕的缘故。如果想要尝试，就需小心不要过度扩展，否则周围区域都有被吸收入智识界的危险。",
-
   "not.real.translation.key.1": "TODO: Add a structure that is implied to be part of a laboratory that has been ripped from the overworld by an engorged gateway",
-
   "oneironaut.page.lore.science2.1": "真是个奇怪的地方。组成此处海洋的液体不比水致密多少，那些岛屿由密度类似玄武岩的岩石构成，却能浮在其中。而且，此处的所有事物都似乎瞬息万变，如梦似幻。但我比从前任何时候都要清醒，这又怎么会是梦境？",
   "oneironaut.page.lore.science2.2": "这种清醒感应当是此处环境媒质的效果，它会润滑我的思维。这里的媒质浓度甚至超过了咒灵的核心，它们的天然消耗也因此缩减到无穷小。有趣的是，那些带有某人灵魂印记的咒灵不会受此效应影响，因此咒灵无法用于长时存储真名。$(br)这些环境媒质甚至会从足够大的维度裂缝中渗漏出去，正是它维持了裂隙另一侧距离足够近的咒灵的形态。",
   "oneironaut.page.lore.science3.1": "这种晶体很是有趣。一件仅由媒质构成的物体，浓度超越了传统的构筑方块，甚至超越了我在图书馆中的同事们研究的那些致密媒质晶体。连媒质密度相近的紫水晶中的都有痕量二氧化硅，此晶体中却完全不存在杂质。而令其静置一段时间后，晶体粉末会以分形模式累积，就好像在持续不断地施法。",
@@ -285,7 +277,7 @@
   "oneironaut.page.hover_elevator.1": "使用原产于智识界的材料，再加上与飘浮有关的原材料，做出的设备能够产生具有推动力的能量流；我站在其中也会被推动，而且很难摔出来。使用时必须令其朝向另外一个此类设备，也即两个此类设备需面对面放置。放置妥当后，两端均需以",
   "oneironaut.page.hover_elevator.2": "红石信号激活，若两者在各自范围内（水平方向 64 米，垂直方向 128 米），则其间会产生能量流。走入能量流后我会被固定在原地；往两端中的一端看时，会向该方向加速至最大速度。此最大速度与我的视线与能量流的平行程度成正比。潜行时会强制将我锁定在原地，无论往哪个方向看都是如此。",
   "oneironaut.page.hover_elevator.3": "$(o)在真的用这东西之前，我最好还是穿双远距防摔靴当保险。",
-  "oneironaut.page.hover_elevator.meme":"$(o)淘气的咒术师会被送到飘浮方块里去喔。",
+  "oneironaut.page.hover_elevator.meme": "$(o)淘气的咒术师会被送到飘浮方块里去喔。",
   "oneironaut.page.hover_elevator.4": "此外，还可以制造一个中继器，用于延长端设备的范围。经过此中继器的能量流会恢复至其刚离开端设备的状态。如此强大的器具自然需要强大的组件，但就算如此，能量流在经过 3 个中继器后，也会因太过不稳定而无法维持。",
   "oneironaut.page.hover_elevator.5": "好在由于某种原因，此设备并没有传统意义上的实体；也即在能量流中移动时可以直接穿过去，而不需要小心翼翼地绕过。$(br)$(o)不会的，它不会在延续能量流之前顿一下的。",
   "oneironaut.page.flayrevival.1": "剥离完意识的村民、或是被$(l:items/mindrender)意识撕裂者$(/l)摧残到仅剩最后一丝气息的生物，它们都变成了毫无用途的空壳，我对此相当苦恼。尽管它们$(o)确实$()能自己完成少数几种任务；但除此之外的大多数任务就连无智慧可言的野兽都能做好，它们却无能为力了。好在我发现了一个法术，能让这些空壳具有某种程度的认知能力。",
@@ -310,10 +302,8 @@
   "oneironaut.page.slipwaymanipulation.5": "要是我$(o)真要$()让它完全消失，可以向被压制的质道送去一份村民的意识，相当于塞上了裂隙的另一端，阻止它不断修复时空结构中的破损。",
   "oneironaut.page.slipwaymanipulation.6": "这一过程会产生某种残余物，它的性质相当神秘。",
   "oneironaut.page.slipwaymanipulation.7": "似乎有某种跨越多个维度的能量场，而它正是发源于向我的思考收取代价的维度。$(br2)$(o)比我的头小，所以应该吃起来不会有危险……",
-
   "oneironaut.page.deep_noosphere_main.1": "智识界是片环境恶劣的荒地，但这里更是危机四伏。周围流体的压力已经能算是威胁了，高能态的媒质甚至可以蚀穿大多数物质，意识在这里脆弱得和块破布一样。$(br2)我如果想在这里保全性命，就需要新的手段。",
   "oneironaut.page.deep_noosphere_main.2": "尽管这里确实极其危险，也并非完全无用。首先，此处距离经过了十六倍缩放，在此移动一米相当于在其他大多数领域内移动十六米。",
-
   "this.is.a.comment.5": "Advancements--------------------------------------------------------------------------------------------",
   "oneironaut.advancements.noosphere.enter": "思维与梦的领域",
   "oneironaut.advancements.noosphere.enter.description": "进入智识界",
@@ -345,7 +335,6 @@
   "oneironaut.advancements.unflay.description": "你肯定不会直接丢掉的！",
   "oneironaut.advancements.ouchie": "好痛！",
   "oneironaut.advancements.ouchie.description": "难道觉得不会痛吗？",
-
   "this.is.a.comment.6": "Mishaps--------------------------------------------------------------------------------------------",
   "hexcasting.mishap.oneironaut:badcuboid.mismatch": "提供的长方体尺寸不相同。",
   "hexcasting.mishap.oneironaut:badcuboid.toobig": "提供的长方体尺寸过大。",
@@ -373,7 +362,6 @@
   "oneironaut.mishap.invalid_value.class.badentitykey": "一个经过启迪的玩家或剥除意识的村民",
   "oneironaut.mishap.invalid_value.class.nolistsallowed": "一个非列表iota",
   "oneironaut.mishap.invalid_value.class.entitytypelistplease": "一个实体类型列表",
-
   "this.is.a.comment.7": "Other---------------------------------------------------------------------------------------------",
   "hexcasting.iota.oneironaut:dim": "维度",
   "hexcasting.iota.oneironaut:dim.desc": "一个空间印记",
@@ -395,7 +383,6 @@
   "oneironaut.tooltip.wispcapturedevice.uninitialized": "媒质储库未初始化。",
   "text.oneironaut.lorem_ipsum": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
   "oneironaut.tooltip.lich_media_amount": "储库含有：%s/%s（%s）",
-
   "oneironaut.conceptmodifier.falsy": "玩家引用修饰：假值",
   "oneironaut.conceptmodifier.ref_comparison": "玩家引用修饰：比较",
   "oneironaut.conceptmodifier.gtp_splat": "卓越传送物品栏保护",
@@ -405,10 +392,8 @@
   "oneironaut.conceptmodifier.totem": "不死",
   "oneironaut.conceptmodifier.attribute": "属性修饰",
   "oneironaut.conceptmodifier.stack_limit": "栈上限增加",
-
   "oneironaut.conceptmodifier.attribute.overlay.positive": "令%s增加%s%%",
   "oneironaut.conceptmodifier.attribute.overlay.negative": "令%s降低%s%%",
-
   "oneironaut.conceptmodifier.nocore": "未检测到概念核心。要让修饰件运作，应破坏修饰件并重新放置在核心旁。",
   "oneironaut.conceptmodifier.nomodifier": "概念修饰件无法初始化。",
   "oneironaut.conceptmodifier.lens.potency": "强度：%s",
